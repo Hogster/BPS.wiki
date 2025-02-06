@@ -22,3 +22,7 @@
   - Click on the floor plan image where the area or object ends (a red line will appear)
   - Enter the actual distance in metres (m)
   - Click "Save Scale"
+
+When you have added everything you would like to add, please click the "Save Floor Plan" button.
+
+You can always, remove or add receivers, zones and entire floor plans as well as edit the scale at a later stage.
