@@ -1,3 +1,7 @@
+A picture (or video) says more than a thousand words...
+
+![Tracking](https://github.com/Hogster/BPS/blob/main/img/screenshots/bps_setup.gif)
+
 - Click on the BPS side panel
 - Start by giving your floor a name
 - Upload an image containing the floor plan (jpg or png)
