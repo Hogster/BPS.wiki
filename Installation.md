@@ -10,3 +10,8 @@
   - Activate the device
 
 2. Install BLE Positioning System (BPS) through HACS
+
+## Notes
+
+- You need at least 3 active `*_distance_to_*` sensors for trilateration.
+- If your system cannot install BPS due to `scipy/meson` build environment errors, this is a host/dependency issue (not a floor-plan setup issue). Track status in issue [#1](https://github.com/Hogster/BPS/issues/1).

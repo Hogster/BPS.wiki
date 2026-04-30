@@ -16,7 +16,8 @@ A picture (or video) says more than a thousand words...
   - Click "Draw Zone" button
   - Click on the floor plan image roughly in the center where the zone will be
   - Use the corners (red circles) and click-and-hold to scale the zone
-  - Enter the name of the zone. If you have defined areas it could be good idea to name them according to these
+  - Enter the name of the zone. If you have defined areas it could be good idea to name them according to these.
+  - Zones may share the same name (for example multiple `Garden` rectangles). BPS handles these internally with unique zone IDs.
   - Click "Save Zone"
 
 - Set Scale
@@ -28,5 +29,10 @@ A picture (or video) says more than a thousand words...
   - Click "Save Scale"
 
 - When you have added everything you would like to add, please click the "Save Floor Plan" button.
+
+- Tracker icons (optional)
+  - In the tracking row, choose a tracker in the device dropdown.
+  - Select an icon from the icon dropdown, or upload your own icon file.
+  - Click "Save Floor Plan" to persist the tracker-to-icon mapping.
 
 You can always, remove or add receivers, zones and entire floor plans as well as edit the scale at a later stage.
