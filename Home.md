@@ -6,11 +6,11 @@ Welcome to the BPS wiki!
 - [Initial set-up](Initial-set‐up)
 - [Tracking](Tracking)
 - [Real-time tracking](Real‐time-tracking)
+- [Lovelace map card](Lovelace-map-card)
 
-## What's new (v0.1.3)
+## What's new (v0.1.6)
 
-- Realtime auth now uses the active Home Assistant session (no manual token edit in `script.js`).
-- Improved sensor/entity lifecycle stability and legacy ID handling.
-- Zones can now share the same display name (internal zone IDs are used).
-- Custom tracker icons are supported per tracked device.
-- Better handling of reload/unload edge cases and map/media robustness.
+- New native Lovelace card: `custom:bps-map-card`.
+- Floor-aware rendering: each floor card only shows trackers currently on that floor.
+- Polling-only card updates for better dashboard performance across multiple cards/floors.
+- Per-tracker custom icons + scale controls make it easy to track the whole family (and pets) at a glance.
