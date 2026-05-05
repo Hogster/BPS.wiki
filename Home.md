@@ -8,7 +8,7 @@ Welcome to the BPS wiki!
 - [Real-time tracking](Real‐time-tracking)
 - [Lovelace map card](Lovelace-map-card)
 
-## What's new (v0.1.6)
+## What's new (v0.1.5)
 
 - New native Lovelace card: `custom:bps-map-card`.
 - Floor-aware rendering: each floor card only shows trackers currently on that floor.
