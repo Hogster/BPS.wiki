@@ -8,7 +8,7 @@ A picture (or video) says more than a thousand words...
 
 - Place receivers
   - Click "Place Receiver" button
-  - Click on the floor plan image where to bluetooth_proxy device is located
+  - Click on the floor plan image where the bluetooth_proxy device is located
   - Enter the name of the receiver. Name the receiver based on the devices you track with Bermuda. For example, if you have a sensor called "sensor.eriks_apple_watch_distance_to_nsp_kitchen" the receiver name to add is "nsp_kitchen"
   - Click "Save Receiver"
 
