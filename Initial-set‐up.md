@@ -44,11 +44,14 @@ A picture (or video) says more than a thousand words...
 ***
 
 
-- When you have added everything you would like to add, please click the "Save Floor Plan" button.
-
-- Tracker icons (optional)
+**Tracker icons (optional)**
   - In the tracking row, choose a tracker in the device dropdown.
   - Select an icon from the icon dropdown, or upload your own icon file.
   - Click "Save Floor Plan" to persist the tracker-to-icon mapping.
 
+
+***
+
+
+- When you have added everything you would like to add, please click the "Save Floor Plan" button.
 You can always, remove or add receivers, zones and entire floor plans as well as edit the scale at a later stage.
