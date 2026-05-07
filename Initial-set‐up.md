@@ -6,13 +6,19 @@ A picture (or video) says more than a thousand words...
 - Start by giving your floor a name
 - Upload an image containing the floor plan (jpg or png)
 
-**- Place receivers**
+
 ***
 
+
+**- Place receivers**
   - Click "Place Receiver" button
   - Click on the floor plan image where the bluetooth_proxy device is located
   - Enter the name of the receiver. Name the receiver based on the devices you track with Bermuda. For example, if you have a sensor called "sensor.eriks_apple_watch_distance_to_nsp_kitchen" the receiver name to add is "nsp_kitchen"
   - Click "Save Receiver"
+
+
+***
+
 
 **- Draw zones**
   - Click "Draw Zone" button
@@ -21,6 +27,10 @@ A picture (or video) says more than a thousand words...
   - Enter the name of the zone. If you have defined areas it could be good idea to name them according to these.
   - Zones may share the same name (for example multiple `Garden` rectangles). BPS handles these internally with unique zone IDs.
   - Click "Save Zone"
+
+
+***
+
 
 - Set Scale
   - Click "Set Scale" button
