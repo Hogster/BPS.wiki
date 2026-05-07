@@ -10,7 +10,7 @@ A picture (or video) says more than a thousand words...
 ***
 
 
-**- Place receivers**
+**Place receivers**
   - Click "Place Receiver" button
   - Click on the floor plan image where the bluetooth_proxy device is located
   - Enter the name of the receiver. Name the receiver based on the devices you track with Bermuda. For example, if you have a sensor called "sensor.eriks_apple_watch_distance_to_nsp_kitchen" the receiver name to add is "nsp_kitchen"
@@ -20,7 +20,7 @@ A picture (or video) says more than a thousand words...
 ***
 
 
-**- Draw zones**
+**Draw zones**
   - Click "Draw Zone" button
   - Click on the floor plan image roughly in the center where the zone will be
   - Use the corners (red circles) and click-and-hold to scale the zone
@@ -32,13 +32,17 @@ A picture (or video) says more than a thousand words...
 ***
 
 
-- Set Scale
+**Set Scale**
   - Click "Set Scale" button
   - Look for an area or object (such as a wall) where you know the actual distance in metres (m)
   - Click on the floor plan image where the area or object starts (a red circle will appear)
   - Click on the floor plan image where the area or object ends (a red line will appear)
   - Enter the actual distance in metres (m)
   - Click "Save Scale"
+
+
+***
+
 
 - When you have added everything you would like to add, please click the "Save Floor Plan" button.
 
