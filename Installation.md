@@ -14,5 +14,5 @@
 ## Notes
 
 - You need at least 3 active `*_distance_to_*` sensors for trilateration.
-- BPS runs on every 64-bit Home Assistant install, including **Raspberry Pi 4/5, Home Assistant Green/Yellow** and x86-64 machines. Since v0.2.2 BPS requires SciPy 1.16+, which ships prebuilt wheels for Home Assistant OS on ARM, so nothing has to be compiled.
+- BPS runs on every 64-bit Home Assistant install, including **Raspberry Pi 4/5, Home Assistant Green/Yellow** and x86-64 machines. Home Assistant now ships NumPy and SciPy itself, and Shapely installs as a prebuilt wheel, so nothing has to be compiled.
 - Still seeing `meson-python: error: Could not find ninja` (old issue [#1](https://github.com/Hogster/BPS/issues/1))? Update Home Assistant and BPS to the latest versions and restart. 32-bit systems (ARMv7/i386) are not supported, as Home Assistant itself no longer supports them.
