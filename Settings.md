@@ -1,6 +1,8 @@
 **Settings tab** (administrators only, unless *Full access* is on).
 
 ### Features
+![Settings: Features card with Follow me, Suggestions and History switches](https://raw.githubusercontent.com/Hogster/BPS/main/img/screenshots/settings-features.png)
+
 All features start off, except History.
 - **Follow me**: see [Follow me](Follow-me).
 - **Suggestions**: see [Suggestions](Suggestions).
@@ -10,9 +12,13 @@ All features start off, except History.
 Choose which page the Home Assistant app opens when someone taps a BPS notification. Put the suggestion card there (YAML in the same section).
 
 ### Persons
+![Settings: Persons card with trackers in priority order and the notify service](https://raw.githubusercontent.com/Hogster/BPS/main/img/screenshots/settings-persons.png)
+
 See [Persons](Persons).
 
 ### Access
+![Settings: Access card with the Full access for all users switch](https://raw.githubusercontent.com/Hogster/BPS/main/img/screenshots/settings-access.png)
+
 Everyone in Home Assistant can open the BPS panel. By default, **only administrators** can change floor plans, zones, calibration and settings. Other users only see the **Learned** tab, with their own data. *Full access for all users* lets every user configure BPS, as before 0.3.0. Learned patterns stay private either way.
 
 ### Language

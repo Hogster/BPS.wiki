@@ -45,6 +45,9 @@ A level is a percentage (`30`, `"30%"`), `"off"`, `"on"`, or `{brightness_pct: 3
 The notification lists exactly what will happen, for example *Ceiling 25 % · Spots 50 % · Floor lamp off*.
 
 ### Own extras, per person
+![Learned tab: a suggestion with its base light levels, an own extra with a checkbox per person, and Edit text](https://raw.githubusercontent.com/Hogster/BPS/main/img/screenshots/learned-suggestion.png)
+*Learned tab: *What happens on yes* lists the zone's lights and levels; *Own extras* (framed) shows an extra with a checkbox per person; *Edit text* (framed) changes the title and texts.*
+
 In the **Learned** tab everyone can add their own extras to a suggestion:
 - more lights, also in other rooms, with a level or off;
 - speakers: one speaker or *all speakers in the house*, mute, pause or a volume;

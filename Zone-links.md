@@ -2,6 +2,12 @@ Each zone can be linked to what physically belongs to it. Follow me, suggestions
 
 **Open the dialog:** the link icon next to a zone in the *Zones & Receivers* sidebar (Map & Setup tab).
 
+![Zones & Receivers sidebar with the link icon of a zone highlighted](https://raw.githubusercontent.com/Hogster/BPS/main/img/screenshots/zone-links-icon.png)
+*The link icon (framed) next to each zone.*
+
+![Link devices dialog: Home Assistant area, media players, presence sensors and lights](https://raw.githubusercontent.com/Hogster/BPS/main/img/screenshots/zone-links-dialog.png)
+*The dialog: ticked items are linked, the rest are suggestions with their reason (same area, name match).*
+
 | Link | Used for |
 |---|---|
 | **Home Assistant area** | Lights, covers etc. in that area count as "in this zone" for the history (who switched on the kitchen light?). |

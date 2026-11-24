@@ -1,5 +1,8 @@
 Welcome to the BPS wiki!
 
+![The BPS panel: Map & Setup tab with floor plan, zones and receivers](https://raw.githubusercontent.com/Hogster/BPS/main/img/screenshots/overview-map-setup.png)
+*The BPS panel (sidebar → BPS). Tabs: **Map & Setup** (floor plans, zones, receivers), **Receiver Calibration** (calibration and receiver placement), **Debugging**, **Settings** (features, persons, access) and **Learned** (suggestions and history).*
+
 ## Quick links
 
 - [Installation](Installation)
@@ -19,9 +22,9 @@ Welcome to the BPS wiki!
 BPS goes from *where is everyone* to a home that reacts to it:
 
 - **Persons.** Several trackers per person, the best usable one wins, giving `sensor.bps_person_<person>_zone`.
-- **Zone links.** Each zone gets its HA area, speakers and room sensors (cameras, mmWave) for people without trackers.
+- **Zone links.** Each zone gets its HA area, speakers, room sensors (cameras, mmWave) for people without trackers, and lights.
 - **Follow me.** Music follows you from room to room, always opt-in.
-- **Suggestions.** `bps.suggest` asks the people in a room before doing something, and learns per person (3 yes and it just happens, with Undo).
+- **Suggestions.** `bps.suggest` asks the people in a room before changing that room's lights, lists exactly what happens, and learns per person (3 yes and it just happens, with Undo). Everyone can add their own extras.
 - **Learned tab.** History of questions, answers and follow-me sessions, with progress towards learned routines.
 - **Receiver placement.** A heat map of expected precision, and where one more receiver helps most.
 - **Access control.** Only administrators can change BPS by default.

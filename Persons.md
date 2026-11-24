@@ -1,5 +1,8 @@
 A *person* (HA `person.*`) can carry several BPS trackers: a wearable, a watch, a phone. Link them under **Settings → Persons**, best first.
 
+![Settings: Persons card with trackers in priority order and the notify service](https://raw.githubusercontent.com/Hogster/BPS/main/img/screenshots/settings-persons.png)
+*Settings → Persons: trackers in priority order (arrows to reorder), its kind and charging sensor, status, and the notify service.*
+
 The first *usable* tracker decides where the person is. BPS skips a tracker that is:
 - **not seen** recently;
 - **charging** (pick its battery-state or charging sensor);

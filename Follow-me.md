@@ -5,6 +5,10 @@ Music follows a person from room to room. It is **always opt-in**: nothing follo
 ### Starting
 - **Notification.** When music starts in the zone you are in, BPS asks *"Follow me?"*. It doesn't ask when an automation or script starts the music (for example restoring it after an announcement), and it asks at most every 30 minutes per speaker.
 - **Dashboard button.** It calls `bps.follow_me_start` and acts for whoever presses it. Settings → Features → *Follow me buttons for the dashboard* builds the card YAML for your persons.
+
+  ![Settings: Follow me buttons for the dashboard, with generated card YAML and a Copy button](https://raw.githubusercontent.com/Hogster/BPS/main/img/screenshots/follow-me-yaml.png)
+  *Settings → Features → *Follow me buttons for the dashboard*: copy, then Dashboard → Edit → Add card → Manual.*
+
 - **Automation.** Call `bps.follow_me_start` with `person:`.
 
 ### While it runs
