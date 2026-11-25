@@ -5,7 +5,9 @@ Welcome to the BPS wiki!
 
 ## Quick links
 
+- [Hardware: what to buy and where to put it](Hardware)
 - [Installation](Installation)
+- [Add a phone or watch](Add-a-phone-or-watch)
 - [Initial set-up](Initial-set‐up)
 - [Tracking](Tracking)
 - [Real-time tracking](Real‐time-tracking)

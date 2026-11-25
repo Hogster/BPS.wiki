@@ -1,6 +1,6 @@
 1. Install Bermuda
-2. Make sure you have at least three bluetooth_proxy devices
-3. Activate the entities "Distance to xxx"
+2. Make sure you have at least three bluetooth_proxy devices (see [Hardware](Hardware) for what to buy and where to put them)
+3. Activate the entities "Distance to xxx". From BPS 0.3.0b2 you can skip this: install BPS, then press **Turn on** under *Settings → Bluetooth devices* in the BPS panel. To get your phone or watch into Bermuda first, see [Add a phone or watch](Add-a-phone-or-watch).
   - Click on the Bermuda integration
   - Click on devices ![Step 1](https://github.com/Hogster/BPS/blob/main/img/screenshots/step1.png)
   - Click on one of your devices (you have to do this for all devices you want to track. ![Step 2](https://github.com/Hogster/BPS/blob/main/img/screenshots/step2.png)
