@@ -62,6 +62,6 @@ A phone lying on the kitchen table is not the person. That is why a person can h
 
 - 4–6 receivers per floor. Mix: ESP32 with Ethernet in the big rooms, Shellys behind the switches where you don't want boxes.
 - One tracker per person: the phone you already have, plus a watch or tag for those who leave their phone around.
-- Nothing else; BPS and Bermuda are free in HACS.
+- Nothing else; BPS and Bermuda are free in the Marketplace (formerly HACS).
 
 Next: [Installation](Installation) → [Initial set-up](Initial-set‐up) → [Receiver placement](Receiver-placement).

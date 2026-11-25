@@ -9,7 +9,9 @@
   - Click the cog
   - Activate the device
 
-2. Install BLE Positioning System (BPS) through HACS
+2. Install BLE Positioning System (BPS) through the Marketplace (formerly HACS)
+
+**Beta versions:** in the Marketplace, open BPS → ⋮ → *Include pre-releases*, then update, or use ⋮ → *Install another version*.
 
 ## Notes
 
