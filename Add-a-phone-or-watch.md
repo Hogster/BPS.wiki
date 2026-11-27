@@ -7,7 +7,18 @@ BPS can only place what [Bermuda](https://github.com/agittins/bermuda) can recog
 | **Beacon tag** (key ring, collar) | Nothing; it has a fixed address | 1 min |
 | **Other watches and bands** | Most broadcast a fixed address; some need the IRK like an iPhone | varies |
 
-Then, for every device: [let Bermuda track it](#2-let-bermuda-track-it) and [turn on its distance sensors](#3-turn-on-the-distance-sensors).
+## The quick way: the guide in BPS (0.4.0b1 and later)
+*Settings → Bluetooth devices → **+ Add a phone, watch or tag*** walks you through everything on this page in five steps:
+
+1. **What do you want to add?** Android phone, iPhone or iPad, Apple Watch, or a tag.
+2. **Make it recognisable.** Android: BPS lists the phones that have the Companion app's *BLE transmitter*, and tells you where to turn it on if yours isn't there. Apple: BPS lists what is already in *Private BLE Device*, and links here for getting the IRK ([see below](#iphone-ipad-and-apple-watch)).
+3. **Find your device.** Keep it at least an arm's length from your receivers and press **Start**, then hold it right against one of them for about 30 seconds (unlock a phone now and then, so it keeps sending). BPS shows the devices that suddenly came close, like *0.3 m from Kitchen (was 6.1 m)*. Press **This is mine**.
+4. **Add it to Bermuda.** If Bermuda doesn't track it yet, BPS adds it to Bermuda's *Configure → Select devices* on your click, exactly as if you did it there. Bermuda restarts itself.
+5. **Distance sensors and person.** BPS turns on the device's distance sensors (not needed when [BPS reads Bermuda directly](Reading-Bermuda-directly)) and lets you link it to a person.
+
+The rest of this page is the same thing by hand, and the background for each step.
+
+By hand, for every device: [let Bermuda track it](#2-let-bermuda-track-it) and [turn on its distance sensors](#3-turn-on-the-distance-sensors).
 
 ## 1. Make the device recognisable
 

@@ -8,6 +8,9 @@ All features start off, except History.
 - **Suggestions**: see [Suggestions](Suggestions).
 - **History**: a local log of zone changes and manual changes to lights, players, covers and climate (who, where, when), plus questions, answers and follow-me sessions. It feeds the Learned tab and, later, learned routines. It is stored in `<config>/bps_data/events-YYYY-MM.jsonl` on your Home Assistant only, for 3 months. Turn it off to stop collecting; follow me and suggestions keep working.
 
+### Bluetooth devices
+Every device Bermuda tracks, with its distance sensors. **+ Add a phone, watch or tag** opens the guide ([Add a phone or watch](Add-a-phone-or-watch)). **Manage distance sensors automatically** turns on sensors for new receivers, or turns them all off when BPS can [read Bermuda directly](Reading-Bermuda-directly).
+
 ### Notifications
 Choose which page the Home Assistant app opens when someone taps a BPS notification. Put the suggestion card there (YAML in the same section).
 
