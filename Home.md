@@ -26,6 +26,7 @@ Welcome to the BPS wiki!
 - **Add a phone, watch or tag.** A guide in *Settings → Bluetooth devices* finds your device among everything Bermuda sees (hold it against a receiver), adds it to Bermuda and turns on its sensors. See [Add a phone or watch](Add-a-phone-or-watch).
 - **Reads Bermuda directly.** With Bermuda's proposed read API, BPS needs no distance sensors and turns them off by itself, and back on if the API stops working. See [Reading Bermuda directly](Reading-Bermuda-directly).
 - **Truth marks and fingerprint positioning.** Show BPS where a device really is and see how many metres off it was; optionally mix in a second, fingerprint-based position. See [Accuracy](Accuracy).
+- **Floor plans behind login** (0.4.0b2). Images live in `config/bps_maps` and are only shown to logged-in users; existing images are moved automatically. Direct `/local/bps_maps/...` links stop working. See [Lovelace map card](Lovelace-map-card).
 
 ## What's new (v0.3.0)
 
