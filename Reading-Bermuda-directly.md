@@ -1,6 +1,6 @@
 BPS gets its distances from [Bermuda](https://github.com/agittins/bermuda). Until now the only way was Bermuda's *Distance to …* sensors: one per device **and** receiver. Two phones and 19 receivers make 38 sensors, each writing to the recorder and sending updates to every open dashboard, about once a second.
 
-A read API for other integrations is proposed for Bermuda ([agittins/bermuda#834](https://github.com/agittins/bermuda/pull/834), by David Coulson). **When your Bermuda has it**, BPS 0.4.0b1 and later read the distances straight from Bermuda's memory. Same numbers, no sensors needed.
+A read API for other integrations is proposed for Bermuda ([agittins/bermuda#834](https://github.com/agittins/bermuda/pull/834), by David Coulson). **When your Bermuda has it**, BPS 0.4.0 and later read the distances straight from Bermuda's memory. Same numbers, no sensors needed.
 
 ## What BPS does by itself
 With *Settings → Bluetooth devices → **Manage distance sensors automatically*** on (the default):

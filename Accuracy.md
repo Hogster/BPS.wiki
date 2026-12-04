@@ -1,4 +1,4 @@
-How far off is BPS in your house, in metres? And would a second method do better? From 0.4.0b1, BPS can answer both, if you show it where your devices really are.
+How far off is BPS in your house, in metres? And would a second method do better? From 0.4.0, BPS can answer both, if you show it where your devices really are.
 
 ## Truth marks: "it's actually here"
 1. On the **Map & Setup** tab, find the device in the legend and press **📍** next to it.

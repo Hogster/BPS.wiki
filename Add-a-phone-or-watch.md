@@ -7,7 +7,7 @@ BPS can only place what [Bermuda](https://github.com/agittins/bermuda) can recog
 | **Beacon tag** (key ring, collar) | Nothing; it has a fixed address | 1 min |
 | **Other watches and bands** | Most broadcast a fixed address; some need the IRK like an iPhone | varies |
 
-## The quick way: the guide in BPS (0.4.0b1 and later)
+## The quick way: the guide in BPS (0.4.0 and later)
 *Settings → Bluetooth devices → **+ Add a phone, watch or tag*** walks you through everything on this page in five steps:
 
 1. **What do you want to add?** Android phone, iPhone or iPad, Apple Watch, or a tag.
@@ -53,7 +53,7 @@ Devices added through Private BLE Device are picked up by Bermuda automatically.
 ## 3. Turn on the distance sensors
 Bermuda creates one *Distance to …* sensor per receiver for the device, and creates them **turned off**. BPS needs them on.
 
-**In BPS (0.3.0b2 and later):** *Settings → Bluetooth devices* lists every device Bermuda tracks, with how many sensors are on. Press **Turn on** next to the device. Home Assistant reloads Bermuda about 30 seconds later, and the device then shows up under *Map & Setup → Tracking*.
+**In BPS (0.4.0 and later):** *Settings → Bluetooth devices* lists every device Bermuda tracks, with how many sensors are on. Press **Turn on** next to the device. Home Assistant reloads Bermuda about 30 seconds later, and the device then shows up under *Map & Setup → Tracking*.
 
 With *Turn on new receivers automatically* (on by default), receivers you add later get their sensors turned on too, for every device that already has some on. Sensors you turned off yourself stay off.
 
