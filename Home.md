@@ -36,7 +36,7 @@ BPS goes from *where is everyone* to a home that reacts to it:
 - **Zone links.** Each zone gets its HA area, speakers, room sensors (cameras, mmWave) for people without trackers, and lights.
 - **Follow me.** Music follows you from room to room, always opt-in.
 - **Suggestions.** `bps.suggest` asks the people in a room before changing that room's lights, lists exactly what happens, and learns per person (3 yes and it just happens, with Undo). Everyone can add their own extras.
-- **Learned tab.** History of questions, answers and follow-me sessions, with progress towards learned routines.
+- **Learned tab.** History of questions, answers and follow-me sessions, with how much history BPS has collected for learned routines (planned for a later version).
 - **Receiver placement.** A heat map of expected precision, and where one more receiver helps most.
 - **Access control.** Only administrators can change BPS by default.
 - **Swedish and English** throughout.

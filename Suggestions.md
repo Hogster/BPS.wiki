@@ -2,8 +2,35 @@ BPS can ask the people in a room before it does something for them, and learn fr
 
 **Turn it on:** Settings → Features → Suggestions.
 
-### Making a suggestion
-*When* it is a good moment is up to an automation; *who* to ask and *how* is BPS's job:
+### What BPS adds to a normal automation
+"Dim the lights when the TV is on" is an automation you can write without BPS. It just does it, for whoever is in the room, every time. A suggestion does the same thing, but BPS:
+- **asks the right people:** only those it sees in that room, on their own phone;
+- **asks before it acts,** with exactly what will change: *Ceiling 25 % · Spots 50 %*;
+- **learns per person:** after 3 yes in a row it just happens for you, with **Undo**. Your partner is still asked until they have said yes 3 times too;
+- **takes no for an answer:** *Don't ask again* stops it, for that person only;
+- lets everyone add **their own extras**, like pausing the music, without touching the automation.
+
+You decide *when* it is a good moment (step 1 and 2). BPS decides *who* to ask, *how*, and whether to ask at all.
+
+### Step 1: a sensor for "it's a good moment"
+Any `binary_sensor` works. If you don't have one, a [template sensor](https://www.home-assistant.io/integrations/template/) is the easiest. This one is on when the TV is on and it is dark outside. Put it in `configuration.yaml` (or a package) and replace `media_player.livingroom_tv` with your TV:
+
+```yaml
+template:
+  - binary_sensor:
+      - name: TV watching
+        unique_id: tv_watching
+        state: >
+          {{ is_state('media_player.livingroom_tv', 'on')
+             and is_state('sun.sun', 'below_horizon') }}
+```
+
+It becomes `binary_sensor.tv_watching`. Some TVs report `on` while showing art or a screensaver (a Samsung Frame in art mode, for example). Add a condition for that if yours does.
+
+You can also make it in the UI: *Settings → Devices & services → Helpers → Create helper → Template → Template a binary sensor*.
+
+### Step 2: the automation that suggests
+The automation says *when* and *what*. `bps.suggest` does the rest:
 
 ```yaml
 automation:
@@ -76,6 +103,6 @@ The **Learned** tab shows:
 - every suggestion with exactly what it does, its base levels and everyone's own extras;
 - every suggestion per person (*Asks / Automatic / Never*), with buttons to change it. *Don't ask again* lasts until someone presses *Allow again* here; it is per person, so others in the room are still asked;
 - the last 30 days of questions, answers, automatic runs and follow-me sessions;
-- how far BPS has come towards learning routines on its own: it needs 14 days with someone at home.
+- how many days of history BPS has collected. BPS finding routines on its own, without an automation, is planned for a later version; it will need 14 days with someone at home. Until then, suggestions learn from your answers as described above.
 
 Administrators see everyone. Other users see only themselves.
