@@ -55,3 +55,5 @@ A picture (or video) says more than a thousand words...
 
 - When you have added everything you would like to add, please click the "Save Floor Plan" button.
 You can always, remove or add receivers, zones and entire floor plans as well as edit the scale at a later stage.
+
+**Renaming a floor:** select the floor, then click **Rename…** next to *Floor name*. Zones, receivers, calibration and accuracy marks are kept. A [map card](Lovelace-map-card) or an automation that uses the old name must be updated by hand.

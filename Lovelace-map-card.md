@@ -26,7 +26,7 @@ poll_interval: 3
 
 ## Card options
 
-- `floor` (required): floor name from BPS coordinates. Case-insensitive.
+- `floor` (required): floor name from BPS coordinates. Case-insensitive. If you rename the floor in the panel, change it here too.
 - `entities` (required): tracked base sensors, e.g. `sensor.eriks_iphone_16`.
 - `poll_interval` (optional): update interval in seconds, default `3`.
 - `map_file` (optional): explicit filename of a floor-plan image uploaded in the BPS panel (stored in `config/bps_maps`, served only to logged-in users). An old `image: /local/bps_maps/<file>` still works: the card maps it to the new location.
